@@ -4,8 +4,7 @@
   **Back-End Developer · Game Developer**
 
   <p>
-    Building systems, APIs, and interactive worlds from the ground up.<br/>
-    Focused on clean architecture, web infrastructure, and indie game development.
+    Building scalable back-end systems, web applications, and interactive games from the ground up.
   </p>
 
   <p>
@@ -27,38 +26,31 @@
 
 ---
 
-### `// about me`
+### `// about`
 
-- 💻 **Back-End & Web:** Developing REST APIs, automation tools, and full-stack web applications.
-- 🎮 **Game Dev:** Creating 2D/3D indie games and game jam projects under the alias **Erriquato**.
-- ⚙️ **Infrastructure:** Hands-on experience with Linux environments, Docker containers, and self-hosted services.
+- **Back-End & Infrastructure:** REST APIs, automation tools, Linux servers, and Docker environments.
+- **Game Development:** 2D/3D indie games and jam projects built with Godot under the alias **Erriquato**.
 
 ---
 
 ### `// tech stack`
 
+- **Languages:** `JavaScript` · `TypeScript` · `GDScript` · `Java` · `SQL`
+- **Web & Back-End:** `Node.js` · `Express` · `React` · `HTML5` · `CSS3` · `Tailwind CSS`
+- **Game Dev & Tools:** `Godot Engine` · `SQLite` · `Linux` · `Docker` · `Git`
+
+---
+
+### `// activity`
+
 <div align="center">
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | `JavaScript` · `TypeScript` · `GDScript` · `Java` · `SQL` |
-| **Front-End** | `React` · `HTML5` · `CSS3` · `Tailwind CSS` |
-| **Back-End & DB** | `Node.js` · `Express` · `SQLite` · `REST APIs` |
-| **Game Dev** | `Godot Engine` |
-| **DevOps & Tools** | `Linux` · `Docker` · `Git` · `GitHub` |
-
+  <img src="https://streak-stats.demolab.com?user=gabbdev&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/gabbdev/gabbdev/snake-output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 </div>
 
 ---
 
-### `// github metrics`
-
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gabbsource&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabbsource&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+  <sub><i>"May the Force be with you."</i></sub>
 </div>
-
-<br/>
-
-<div align="center">
-  <img src="
