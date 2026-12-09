@@ -1,19 +1,9 @@
-<div align="center">
-
-# `Gabbdev`
+### Gabriel
 
 17, Brazilian. Back-End & Game Developer.
 
-<br/>
+**JavaScript · TypeScript · Godot · Node.js · React**
 
-<img src="https://skillicons.dev/icons?i=js,ts,godot,nodejs,react&theme=dark" alt="Tech Stack" />
+contato.gabrielr4@gmail.com
 
-<br/><br/>
-
-`contato.gabrielr4@gmail.com`
-
-<br/>
-
-<sub><i>may the force be with you</i></sub>
-
-</div>
+*may the force be with you*
